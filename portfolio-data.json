@@ -270,6 +270,21 @@
     },
     {
       "id": "exp-018",
+      "category": "資訊",
+      "title": "2026 QRACON",
+      "date": "2026/12/13",
+      "role": "機動組組員",
+      "description": "",
+      "evidence": [
+        {
+          "label": "查看照片",
+          "type": "image",
+          "path": "相關照片/資訊研究社社團評鑑.jpg"
+        }
+      ]
+    },
+    {
+      "id": "exp-018",
       "category": "非資訊",
       "title": "PowerTech青少年科技創作競賽台南市選拔賽清道達人組第二名",
       "date": "",
